@@ -1,24 +1,23 @@
-&#x20;\<p align="center">
-&#x20; \<h1 align="center">Real-Time Chat Application\</h1>
-&#x20; \<p align="center">
-&#x20;   \<strong>Build a Real-Time Messaging Platform From Scratch\</strong>
-&#x20; \</p>
-&#x20; \<p align="center">
-&#x20;   A scalable chat application powered by Node.js, TypeScript, Socket.IO, and PostgreSQL.
-&#x20; \</p>
-\</p>
+ <p align="center">
+  <h1 align="center">Real-Time Chat Application</h1>
+  <p align="center">
+    <strong>Build a Real-Time Messaging Platform From Scratch</strong>
+  </p>
+  <p align="center">
+    A scalable chat application powered by Node.js, TypeScript, Fastify, Socket.IO, and PostgreSQL.
+  </p>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-26_LTS-339933?logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-26_LTS-339933?logo=node.js\&logoColor=white)" alt="Node.js" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript\&logoColor=white)" alt="TypeScript" />
-&#x20; \<img src="[https://img.shields.io/badge/Fastify-Framework-black?logo=fastify&logoColor=white](https://img.shields.io/badge/Fastify-Framework-black?logo=fastify\&logoColor=white)" alt="Fastify" />
-&#x20; \<img src="[https://img.shields.io/badge/Socket.IO-Real--Time-black?logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.IO-Real--Time-black?logo=socket.io\&logoColor=white)" alt="Socket.IO" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql\&logoColor=white)" alt="PostgreSQL" />
-&#x20; \<img src="[https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis&logoColor=white](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis\&logoColor=white)" alt="Redis" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-Container-2496ED?logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Container-2496ED?logo=docker\&logoColor=white)" alt="Docker" />
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green.svg](https://img.shields.io/badge/License-MIT-green.svg)" alt="MIT License" />
-\</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-26_LTS-339933?logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Fastify-Framework-black?logo=fastify&logoColor=white" alt="Fastify" />
+  <img src="https://img.shields.io/badge/Socket.IO-Real--Time-black?logo=socket.io&logoColor=white" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-Container-2496ED?logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
+</p>
 ---
 
 ## 📖 Table of Contents
